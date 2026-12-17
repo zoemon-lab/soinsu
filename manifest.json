@@ -1,0 +1,27 @@
+{
+  "name": "ソインスウ｜素因数分解と約数・倍数",
+  "short_name": "ソインスウ",
+  "description": "数を入れると素因数分解の樹形図（小さい素数から／2つのかけ算から の2通りで、どう分けても同じになることも）、累乗の形、約数の一覧と個数、平方数にするには何をかける・わるか、√の簡単な形まで。2〜3つの数の最大公約数・最小公倍数を、すだれ算",
+  "id": "/soinsu/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#7c3aed",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
